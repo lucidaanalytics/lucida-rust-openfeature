@@ -19,7 +19,7 @@ name = "lucida_openfeature"
 [dependencies]
 async-trait = "0.1" # MIT/Apache-2.0
 lucida-analytics = { version = "0.1", features = ["tokio"] }
-open-feature = "0.2" # Apache-2.0
+open-feature = "0.3" # Apache-2.0
 serde_json = "1"
 time = { version = "0.3", features = ["formatting"] }
 
